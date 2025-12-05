@@ -1,0 +1,135 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background: linear-gradient(#ffedf7, #e0f3ff);
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(45deg, #ff9ecb, #7fcaff);
+    padding: 15px;
+    color: #fff;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px #00000030;
+}
+
+/* BANNER */
+.banner {
+    background: url('https://i.ibb.co/9bD8s6w/baby-banner.png');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    color: #fff;
+    text-shadow: 0 3px 8px #000;
+    text-align: center;
+}
+
+.banner h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+/* CATEGORY SECTION */
+.category-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.category-card {
+    width: 120px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 3px 6px #00000025;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.category-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.category-card:hover {
+    transform: scale(1.05);
+}
+
+.category-card p {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* PRODUCTS */
+.products-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product-card {
+    background: #fff;
+    width: 180px;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 4px 12px #00000030;
+    transition: transform 0.3s;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.product-card:hover {
+    transform: scale(1.07);
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff6090;
+}
+
+/* NOTIFICATION */
+.notify-box {
+    text-align: center;
+    margin: 30px;
+}
+
+#notifyBtn {
+    padding: 12px 25px;
+    border: none;
+    background: linear-gradient(45deg, #ff87b0, #76bfff);
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 3px 8px #00000030;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ff9ecb;
+    color: white;
+    margin-top: 40px;
+}

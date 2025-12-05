@@ -1,0 +1,20 @@
+{
+    "name": "BabyBliss",
+    "short_name": "BabyBliss",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#ff9ecb",
+    "icons": [
+        {
+            "src": "https://i.ibb.co/Z1tB4mF/app-icon1.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "https://i.ibb.co/Z1tB4mF/app-icon1.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
